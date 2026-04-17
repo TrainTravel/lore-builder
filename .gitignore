@@ -15,3 +15,6 @@ chroma_db/
 .vscode/
 .idea/
 .DS_Store
+# Example output (generated; don't commit — may contain slightly different
+# tags per run since Gemini is non-deterministic)
+examples/out/
