@@ -43,7 +43,9 @@ dev = [
 lore-builder = "lore_builder.server:main"
 
 [project.urls]
-Homepage = "https://github.com/trainchen/lore-builder"
+Homepage = "https://github.com/TrainTravel/lore-builder"
+Repository = "https://github.com/TrainTravel/lore-builder"
+Issues = "https://github.com/TrainTravel/lore-builder/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/lore_builder"]
