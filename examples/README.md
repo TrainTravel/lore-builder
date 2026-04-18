@@ -78,23 +78,34 @@ Demonstrates: markdown source kind, `primary_key="composer"`, domain
 vocabulary tuning, and that the library is not coupled to fandom use
 cases.
 
-## `us_figures.py` — 20th-century US politicians + billionaires
+## `us_figures.py` — contemporary US political + business figures
 
-Same shape as `composers.py` but exercises a third domain: political
-and financial biography. Three figures included — Theodore Roosevelt
-(reformer-President), Howard Hughes (eccentric billionaire), Huey Long
-(populist governor-senator).
+Same shape as `composers.py` but exercises a third domain: contemporary
+American power. Three figures included — **Donald Trump** (two-time
+President), **Elon Musk** (multi-company founder, 2025 DOGE co-lead),
+**Jeff Bezos** (Amazon / Blue Origin / Washington Post).
 
 ```bash
 python examples/us_figures.py --no-tag
 python examples/us_figures.py   # needs GEMINI_API_KEY
 ```
 
-Demonstrates: yet another vocabulary (`populism`, `machine-politics`,
-`assassination`, …), and that the tagger produces genuinely
-discriminating tags when the vocab is right. Typical output shows
-`isolation` clustering on Hughes, `reform` on Roosevelt/Long,
-`machine-politics` on Long alone.
+Demonstrates: contemporary-figure vocabulary (`tech-ambition`,
+`polarization`, `political-influence`, `branding`, `restructuring`, …),
+and that the tagger produces discriminating tags when the vocabulary
+is tuned to the domain. Typical output shows `tech-ambition`
+clustering on Musk, `political-influence` and `polarization` on Trump,
+`branding` spanning Trump and Bezos' shared reliance on personal /
+corporate identity as a business asset.
 
-All three bios are hand-authored from publicly available
-biographical facts; no copyrighted source material is redistributed.
+**On the choice of figures.** Contemporary polarizing subjects carry
+factual-accuracy risk (evolving legal and public events) and
+perception risk (political framing). The bios in this example are
+written strictly from publicly-reported biographical facts as of
+**April 2026** — widely documented dates, roles, company foundings,
+major events. No editorial stance is taken. Readers should verify
+details against current reporting; this is example data for
+demonstrating the pipeline, not authoritative biography.
+
+All three bios are hand-authored in the author's own words; no
+copyrighted source material is redistributed.

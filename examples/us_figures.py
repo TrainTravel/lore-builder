@@ -39,20 +39,22 @@ OUT_PATH = Path(__file__).parent / "out" / "us_figures_tagged.jsonl"
 
 
 VOCABULARY = [
-    "power", "wealth", "ambition", "populism", "reform",
-    "corruption", "scandal", "media-savvy", "paranoia",
-    "eccentricity", "philanthropy", "isolation", "legacy",
-    "assassination", "showmanship", "nonconformity",
-    "litigation", "propaganda", "grief", "addiction",
-    "machine-politics", "inheritance",
+    "power", "wealth", "ambition", "controversy", "scandal",
+    "litigation", "media-savvy", "showmanship", "innovation",
+    "risk-taking", "reinvention", "philanthropy", "eccentricity",
+    "legacy", "branding", "polarization", "political-influence",
+    "tech-ambition", "media-ownership", "antitrust", "restructuring",
+    "family", "divorce", "isolation", "public-conflict",
 ]
 
 INSTRUCTION = (
-    "You are a political and business historian tagging biographical "
-    "prose about 20th-century American figures. Assign 2-4 tags from "
-    "the vocabulary that best capture the themes of the passage — "
-    "prefer specific tags over generic ones (e.g. 'machine-politics' "
-    "over 'power' when both apply)."
+    "You are a journalist tagging biographical prose about contemporary "
+    "American political and business figures. Assign 2-4 tags from the "
+    "vocabulary that best capture the themes of the passage — prefer "
+    "specific tags over generic ones (e.g. 'tech-ambition' over 'ambition' "
+    "when the passage is about engineering-driven companies; "
+    "'polarization' over 'controversy' when the passage is specifically "
+    "about partisan divide)."
 )
 
 
